@@ -1,0 +1,118 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+	 <OutputType>WinExe</OutputType>
+  <TargetFramework>net8.0-windows</TargetFramework>
+  <UseWindowsForms>true</UseWindowsForms>
+
+  <OutputType>WinExe</OutputType>
+  <TargetFramework>net8.0-windows</TargetFramework>
+  <UseWindowsForms>true</UseWindowsForms>
+
+  <RootNamespace>PhanMemQuanLyNhaTro</RootNamespace>
+  <AssemblyName>PhanMemQuanLyNhaTro</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="UI\Forms\appsettings.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="UI\Forms\appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.0-preview3.25342.7" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.2" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.2" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" Version="10.0.2" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.2" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="UI\Forms\FrmContracts.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>FrmContracts.resx</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Forms\FrmExpenses.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>FrmExpenses.resx</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Forms\FrmInvoices.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>FrmInvoices.resx</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Forms\FrmMaintenance.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>FrmMaintenance.resx</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Forms\FrmMeterReadings.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>FrmMeterReadings.resx</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Forms\FrmPayments.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>FrmPayments.resx</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Forms\FrmServices.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>FrmServices.resx</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Forms\FrmTenants.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>FrmTenants.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="UI\Forms\FrmContracts.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>FrmContracts.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="UI\Forms\FrmExpenses.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>FrmExpenses.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="UI\Forms\FrmInvoices.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>FrmInvoices.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="UI\Forms\FrmMaintenance.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>FrmMaintenance.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="UI\Forms\FrmMeterReadings.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>FrmMeterReadings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="UI\Forms\FrmPayments.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>FrmPayments.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="UI\Forms\FrmServices.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>FrmServices.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="UI\Forms\FrmTenants.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>FrmTenants.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
